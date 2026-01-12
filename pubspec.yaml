@@ -1,0 +1,155 @@
+name: project1
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.2
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  carousel_slider: ^5.1.1
+  dio: ^5.8.0+1
+  shared_preferences: ^2.5.3
+  get_it: ^8.0.3
+  flutter_rating_bar: ^4.0.1
+  video_player_win: ^3.2.0
+  mobile_scanner: ^6.0.10
+  image_picker: ^1.1.2
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  
+  
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^4.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/photo_2025-05-20_19-13-24.jpg
+    - assets/images/shutterstock_1773695441-min-750x750 1.png
+    - assets/images/cheeseburger.png.png
+    - assets/images/delicious-burger.png.png
+    - assets/images/pizza-3.png.png
+    - assets/images/Rectangle 2.png
+    - assets/images/IMG_9331-scaled 1.png
+    - assets/images/food-plate-2 1.png
+    - assets/images/IMG_20250525_212304_225.png
+    - assets/images/photo_2025-05-26_17-51-01.jpg
+    - assets/images/download (5) 1.png
+    - assets/images/svg (1).png
+    - assets/images/175.png
+    - assets/images/Meat-Lovers-Pizza-5-1-480x480 1.png
+    - assets/images/banner3-292x292.png.png
+    - assets/images/image 2.png
+    - assets/images/img4-menu3-300x175.jpg.png
+    - assets/images/Rectangle 2 (1).png
+    - assets/images/shop3-1-202x181.png.png
+    - assets/images/download (4) 1.png
+    - assets/images/cate-2.webp.png
+    - assets/images/order.png
+    - assets/images/1147931.png
+    - assets/images/3246722.png
+    - assets/video/video.mp4
+    - assets/images/8354029.png
+    - assets/images/3081342.png
+    - assets/images/reservation.jpg
+    - assets/images/Picsart_25-08-18_18-04-47-538.png
+    - assets/images/Picsart_25-08-20_01-29-32-365.png
+    - assets/images/Picsart_25-08-20_01-28-59-195.png
+    - assets/images/Picsart_25-08-20_01-29-20-371.png
+    - assets/images/Picsart_25-08-20_02-33-25-838.png
+    - assets/images/1753305848015.png
+    - assets/images/عصير برتقال طبيعي.jpg
+    - assets/images/1000122177.png
+    - assets/images/1000122176.png
+    - assets/images/1000122106.png
+    - assets/images/6239078.png
+    - assets/images/1753305848015.png
+    - assets/images/BackgroundEraser_٢٠٢٥٠٩١٢_١٥١١٢٢٠٠٢.png
+    - assets/images/BackgroundEraser_٢٠٢٥٠٩١٤_١٧٥٩٣٣٨٨٨.png
+   
+   
+   
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+    - family: Cairo
+      fonts:
+      
+        - asset: assets/images/fonts/Cairo-Bold.ttf
+    
+          weight: 700
+
+    - family: AncizarSerif
+      fonts:
+
+        - asset: assets/images/fonts/AncizarSerif-BoldItalic.ttf
+      
+          weight: 900
+
+    - family: PlayfairDisplay
+      fonts:
+
+        - asset: assets/images/fonts/PlayfairDisplay-BoldItalic.ttf      
+          weight: 900 
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
